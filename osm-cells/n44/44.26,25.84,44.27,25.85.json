@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.26,"west":25.84,"north":44.27,"east":25.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2535749305",44.26498,25.84692,"TSV","amenity/fuel"],["way/1490150907",44.26734,25.84776,"Dezmembrări auto","landuse/industrial"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.23,"west":27.95,"north":45.24,"east":27.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7740441009",45.23985,27.95817,"Restaurant Nemo","amenity/restaurant"],["way/829246441",45.23998,27.95831,"Nemo","building/yes"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.31,"west":26.27,"north":44.32,"east":26.28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10189028999",44.31509,26.27912,"TSV","amenity/fuel"],["node/13644810788",44.3151,26.27976,"","man_made/charge_point"]]}

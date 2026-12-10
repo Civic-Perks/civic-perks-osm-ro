@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.05,"west":24.24,"north":45.06,"east":24.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14142987634",45.05738,24.24821,"","amenity/parking"],["node/5404855780",45.05942,24.24701,"Stație de autobuz","highway/bus_stop"]]}

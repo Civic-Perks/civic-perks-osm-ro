@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.81,"west":27.94,"north":45.82,"east":27.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3145905585",45.81295,27.94801,"Băleni","railway/halt"],["way/845025157",45.81299,27.94788,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.69,"west":21.65,"north":45.7,"east":21.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3144142054",45.69032,21.6576,"Căpăt","public_transport/station"],["way/862494046",45.69034,21.65791,"","public_transport/platform"]]}

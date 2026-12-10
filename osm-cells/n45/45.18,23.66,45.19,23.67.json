@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.18,"west":23.66,"north":45.19,"east":23.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4779878338",45.18297,23.66784,"Biserică","amenity/place_of_worship"],["way/492713123",45.18367,23.66768,"Cimitir","amenity/grave_yard"]]}

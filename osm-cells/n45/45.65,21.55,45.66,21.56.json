@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.65,"west":21.55,"north":45.66,"east":21.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3144139540",45.65905,21.55213,"Bacova","railway/halt"],["way/862494045",45.65908,21.55247,"","public_transport/platform"]]}

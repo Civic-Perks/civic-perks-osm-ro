@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.43,"west":21.44,"north":45.44,"east":21.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2967259887",45.4313,21.44107,"","amenity/fuel"],["way/1445788793",45.43236,21.44291,"MaxUtil","landuse/industrial"]]}

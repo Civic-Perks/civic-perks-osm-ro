@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.04,"west":26.47,"north":47.05,"east":26.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3587449107",47.04246,26.47711,"Biserica Corni","amenity/place_of_worship"],["way/352957563",47.04251,26.47712,"","amenity/grave_yard"]]}

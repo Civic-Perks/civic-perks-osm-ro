@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.12,"west":26.66,"north":45.13,"east":26.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11876534938",45.12471,26.66429,"","amenity/bus_station"],["way/1279347663",45.12654,26.66438,"Shurra","tourism/hotel"]]}

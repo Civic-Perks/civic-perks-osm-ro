@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.86,"west":23.84,"north":44.87,"east":23.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3631522120",44.86011,23.84076,"","amenity/place_of_worship"],["way/358188541",44.86025,23.84084,"","amenity/grave_yard"]]}

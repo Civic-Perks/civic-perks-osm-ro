@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.09,"west":23.32,"north":45.1,"east":23.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2724149279",45.09,23.32521,"Ezureni","railway/halt"],["way/1539685068",45.09014,23.32389,"","amenity/bus_station"]]}

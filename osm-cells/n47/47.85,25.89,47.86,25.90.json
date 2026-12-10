@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.85,"west":25.89,"north":47.86,"east":25.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6199428606",47.85224,25.89703,"Harmonie","tourism/hotel"],["node/7488650938",47.85451,25.89242,"ChargePoint","amenity/charging_station"]]}
