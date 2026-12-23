@@ -1,0 +1,62 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "RO",
+  "name": "Romania"
+ },
+ "at": "2026-12-23T14:39:23Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 28647,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 7258,
+   "bytes": 899893,
+   "south": 42.1548,
+   "north": 44.4493
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 7887,
+   "bytes": 899772,
+   "south": 44.4492,
+   "north": 45.4961
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 6722,
+   "bytes": 899776,
+   "south": 45.496,
+   "north": 46.1674
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 6780,
+   "bytes": 728668,
+   "south": 46.1674,
+   "north": 48.2385
+  }
+ ],
+ "bytes": 3428109,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 1632,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1256,
+    "bytes": 900138
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 376,
+    "bytes": 191282
+   }
+  ],
+  "bytes": 1091420,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

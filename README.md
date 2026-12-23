@@ -4,8 +4,9 @@ The named places and the cities of **Romania** (RO), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 363,866 places in 29 part(s) of this repository
-- 20,173 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 364,629 places in 29 part(s) of this repository
+- 20,175 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 28,647 transport stops and 1,632 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **133 cities**, **320 towns** and 19,720 smaller settlements, 20,173 rows in all:
+The cities and towns this repository names — **133 cities**, **320 towns** and 19,722 smaller settlements, 20,175 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -207,7 +208,7 @@ The cities and towns this repository names — **133 cities**, **320 towns** and
 | Bușteni | town | 45.4029 | 25.5378 |
 | Bușteni | town | 45.4145 | 25.5353 |
 | Băbeni | town | 44.9705 | 24.2251 |
-| Băbeni | town | 44.9753 | 24.2346 |
+| Băbeni | town | 44.9752 | 24.2341 |
 | Băicoi | town | 45.0338 | 25.8628 |
 | Băicoi | town | 45.0364 | 25.8692 |
 | Băile Govora | town | 45.0792 | 24.1840 |
@@ -313,7 +314,7 @@ The cities and towns this repository names — **133 cities**, **320 towns** and
 | Moldova Nouă | town | 44.7351 | 21.6658 |
 | Murfatlar | town | 44.1743 | 28.4108 |
 | Murgeni | town | 46.2018 | 28.0210 |
-| Murgeni | town | 46.2038 | 28.0234 |
+| Murgeni | town | 46.2038 | 28.0233 |
 | Măcin | town | 45.2467 | 28.1383 |
 | Măcin | town | 45.2474 | 28.1342 |
 | Măgurele | town | 44.3502 | 26.0293 |
@@ -425,9 +426,9 @@ The cities and towns this repository names — **133 cities**, **320 towns** and
 | Târgu Frumos | town | 47.2106 | 27.0125 |
 | Târgu Lăpuș | town | 47.4535 | 23.8647 |
 | Târgu Neamț | town | 47.2064 | 26.3604 |
-| Târgu Neamț | town | 47.2099 | 26.3679 |
+| Târgu Neamț | town | 47.2098 | 26.3678 |
 | Târgu Ocna | town | 46.2766 | 26.6124 |
-| Târgu Ocna | town | 46.2798 | 26.6094 |
+| Târgu Ocna | town | 46.2798 | 26.6093 |
 | Tălmaciu | town | 45.6646 | 24.2659 |
 | Tăuții-Măgherăuș | town | 47.6660 | 23.4680 |
 | Tășnad | town | 47.4779 | 22.5849 |
